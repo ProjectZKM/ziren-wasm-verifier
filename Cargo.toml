@@ -7,7 +7,8 @@ members = [
 resolver = "2"
 
 [workspace.dependencies]
-zkm-build = { git = "https://github.com/ProjectZKM/Ziren" }
-zkm-verifier = { git = "https://github.com/ProjectZKM/Ziren" }
-zkm-zkvm = { git = "https://github.com/ProjectZKM/Ziren" }
-zkm-sdk = { git = "https://github.com/ProjectZKM/Ziren" }
+# Pinned to Ziren main (2.1.0).
+zkm-build = { git = "https://github.com/ProjectZKM/Ziren", rev = "45d5232d713fc5dc4fd258f768fc516b929f2b50" }
+zkm-verifier = { git = "https://github.com/ProjectZKM/Ziren", rev = "45d5232d713fc5dc4fd258f768fc516b929f2b50" }
+zkm-zkvm = { git = "https://github.com/ProjectZKM/Ziren", rev = "45d5232d713fc5dc4fd258f768fc516b929f2b50" }
+zkm-sdk = { git = "https://github.com/ProjectZKM/Ziren", rev = "45d5232d713fc5dc4fd258f768fc516b929f2b50" }
