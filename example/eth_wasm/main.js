@@ -10,7 +10,7 @@ import fs from 'node:fs'
 
 const vkey = fs.readFileSync('../binaries/eth_vk.bin');
 
-// Download the proof from https://ethproofs.org/clusters/84a01f4b-8078-44cf-b463-90ddcd124960
+// A Ziren 2.1 compressed proof of Ethereum mainnet block 26546435, and its program vkey.
 const proof = fs.readFileSync('../binaries/eth_proof.bin');
 
 const startTime = performance.now();
