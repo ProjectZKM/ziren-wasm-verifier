@@ -152,8 +152,8 @@ import fs from 'node:fs'
 
 const vkey = fs.readFileSync('../binaries/eth_vk.bin');
 
-// Download the proof from https://ethproofs.org/blocks/23174100 > ZKM
-const proof = fs.readFileSync('../binaries/23174100_ZKM_167157.txt');
+// A Ziren 2.2 compressed proof of Ethereum mainnet block 26706864, and its program vkey.
+const proof = fs.readFileSync('../binaries/eth_proof.bin');
 
 const startTime = performance.now();
 const result = wasm.verify_stark_proof(proof, vkey);
